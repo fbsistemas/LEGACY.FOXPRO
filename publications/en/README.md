@@ -6,6 +6,8 @@ A collection of original documentation about FoxPro 2.6a for Windows and legacy 
 
 - [Publication 001 — Microsoft FoxPro 2.6a for Windows: Language, Runtime Architecture and Migration Engineering](001-language-runtime-and-migration.md). Edition 0.1.0, 2026-12-22.
 
+- [Publication 002 — FoxPro 2.6a: Data Architecture and Lossless Preservation](002-data-preservation.md). Edition 0.1.0, 2026-12-22.
+
 ## Planned series
 
 1. FoxPro 2.6a for Windows: a technical reference.

@@ -17,6 +17,8 @@ Estado inicial / Initial status: 2026-12-22. Los siguientes entregables son plan
 
 Publication 001, edition 0.1.0: [Español](publications/es/001-language-runtime-and-migration.md) · [English](publications/en/001-language-runtime-and-migration.md). Introducción y metodología; referencia exhaustiva pendiente. / Introduction and methodology; exhaustive reference pending.
 
+Publication 002, edition 0.1.0: [Español](publications/es/002-data-preservation.md) · [English](publications/en/002-data-preservation.md). DBF/FPT profiles and preservation methodology, synthetic tests; full format verification pending.
+
 ## Orden editorial / Editorial sequence
 
 1. Alcance, terminología, método de verificación. / Scope, terminology and verification method.

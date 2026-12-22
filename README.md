@@ -17,7 +17,7 @@ Nuestro objetivo es que desarrolladores y responsables de sistemas heredados pue
 
 ### Estado
 
-Inicio editorial. Las referencias, herramientas y estudios se publicarán de forma incremental cuando hayan sido revisados. No se ofrece todavía un intérprete completo ni un conversor automático de aplicaciones.
+Primera publicación disponible: [referencia introductoria y metodología de migración](publications/es/001-language-runtime-and-migration.md). Las siguientes referencias, herramientas y estudios se publicarán incrementalmente tras revisión. No se ofrece todavía un intérprete completo ni un conversor automático de aplicaciones.
 
 ## English
 
@@ -32,7 +32,7 @@ Its goal is to help developers and maintainers understand legacy source code and
 
 ### Status
 
-Editorial foundation. References, tools and studies will be published incrementally after review. This repository does not yet provide a complete interpreter or an automatic application converter.
+First publication available: [introductory technical reference and migration methodology](publications/en/001-language-runtime-and-migration.md). Further references, tools and studies will be published incrementally after review. This repository does not yet provide a complete interpreter or an automatic application converter.
 
 ## Project
 

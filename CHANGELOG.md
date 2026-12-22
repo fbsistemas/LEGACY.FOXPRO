@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22 — Publication 001, edition 0.1.0
+
+- Published the original bilingual introductory technical reference and migration methodology.
+- Added historical source references and a synthetic Python lookup contract with 11 passing assertions.
+- FoxPro runtime tests, exhaustive reference, complete parsers and licensing decisions remain pending.
+
 ## 2026-12-22 — Editorial foundation
 
 - Added bilingual project README and roadmap.
